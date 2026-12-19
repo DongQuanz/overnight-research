@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="overnight-research — Autonomous overnight research harness for Claude Code">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="55%" stop-color="#11182D" />
+      <stop offset="100%" stop-color="#172038" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="86%" cy="80%" r="52%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Outer rounded canvas -->
+  <rect width="1280" height="380" rx="18" fill="url(#bg)" />
+  <rect width="1280" height="380" rx="18" fill="url(#grid)" />
+  <rect width="1280" height="380" rx="18" fill="url(#glow1)" />
+  <rect width="1280" height="380" rx="18" fill="url(#glow2)" />
+  <rect x="0.75" y="0.75" width="1278.5" height="378.5" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" />
+
+  <!-- Top accent hairline -->
+  <rect x="56" y="0" width="240" height="3.5" rx="1.75" fill="url(#accentLine)" />
+
+  <!-- Eyebrow pill -->
+  <g transform="translate(56, 44)">
+    <rect width="308" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+    <circle cx="16" cy="14" r="4" fill="#818CF8" />
+    <text x="29" y="18.5" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">AUTONOMOUS RESEARCH HARNESS</text>
+  </g>
+
+  <!-- Right-side pill -->
+  <g transform="translate(924, 44)">
+    <rect width="300" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+    <text x="150" y="18.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">Claude Code · Zero External Deps</text>
+  </g>
+
+  <!-- Title & tagline -->
+  <text x="56" y="138" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.5">overnight-research</text>
+  <text x="56" y="178" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Run disciplined, quota-aware autonomous research sessions while you sleep.</text>
+  <text x="56" y="206" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">5h/7d quota governor · Auto sleep &amp; wake · CPU worker pool · Pre-registered predictions · Morning report</text>
+
+  <!-- 4-Pillar Strip -->
+  <g transform="translate(56, 246)">
+    <!-- Card 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="262" height="86" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+      <text x="18" y="28" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">01 · QUOTA GOVERNOR</text>
+      <text x="18" y="51" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">quota.py</text>
+      <text x="18" y="71" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">5h/7d caps · auto sleep &amp; wake</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <g transform="translate(274, 43)">
+      <line x1="0" y1="0" x2="20" y2="0" stroke="#64748B" stroke-width="1.8" />
+      <polygon points="20,-4.5 28,0 20,4.5" fill="#64748B" />
+    </g>
+
+    <!-- Card 2 -->
+    <g transform="translate(304, 0)">
+      <rect width="262" height="86" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+      <text x="18" y="28" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">02 · COMPUTE POOL</text>
+      <text x="18" y="51" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">runq.py + CPU Guard</text>
+      <text x="18" y="71" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Live queue · strict GPU gate</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <g transform="translate(578, 43)">
+      <line x1="0" y1="0" x2="20" y2="0" stroke="#64748B" stroke-width="1.8" />
+      <polygon points="20,-4.5 28,0 20,4.5" fill="#64748B" />
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(608, 0)">
+      <rect width="262" height="86" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+      <text x="18" y="28" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">03 · SCIENTIFIC RIGOR</text>
+      <text x="18" y="51" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Pre-Registered Log</text>
+      <text x="18" y="71" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">PREDICTIONS · CHECKPOINT</text>
+    </g>
+
+    <!-- Arrow 3 -->
+    <g transform="translate(882, 43)">
+      <line x1="0" y1="0" x2="20" y2="0" stroke="#64748B" stroke-width="1.8" />
+      <polygon points="20,-4.5 28,0 20,4.5" fill="#64748B" />
+    </g>
+
+    <!-- Card 4 -->
+    <g transform="translate(912, 0)">
+      <rect width="256" height="86" rx="12" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2" />
+      <text x="18" y="28" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">04 · DELIVERABLE</text>
+      <text x="18" y="51" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">MORNING_REPORT.md</text>
+      <text x="18" y="71" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Verdicts, CIs &amp; next actions</text>
+    </g>
+  </g>
+</svg>
